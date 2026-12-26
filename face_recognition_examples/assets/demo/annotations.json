@@ -1,0 +1,140 @@
+{
+  "notice": "Every image in this folder is a procedurally generated synthetic avatar. No real people, photographs or biometric data are included. Demo mode reads face boxes and identities from this manifest, so its detections are simulated.",
+  "generator": "scripts/generate_placeholder_assets.py",
+  "identities": [
+    "Alex Morgan",
+    "Jordan Lee",
+    "Sam Rivera"
+  ],
+  "known": [
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "path": "known/alex-morgan.png",
+      "box": {
+        "top": 36,
+        "right": 202,
+        "bottom": 190,
+        "left": 54
+      }
+    },
+    {
+      "id": "jordan-lee",
+      "name": "Jordan Lee",
+      "path": "known/jordan-lee.png",
+      "box": {
+        "top": 36,
+        "right": 202,
+        "bottom": 190,
+        "left": 54
+      }
+    },
+    {
+      "id": "sam-rivera",
+      "name": "Sam Rivera",
+      "path": "known/sam-rivera.png",
+      "box": {
+        "top": 36,
+        "right": 202,
+        "bottom": 190,
+        "left": 54
+      }
+    }
+  ],
+  "unknown": [
+    {
+      "id": "alex-lookup",
+      "name": "Alex Morgan",
+      "path": "unknown/alex-lookup.png",
+      "box": {
+        "top": 36,
+        "right": 202,
+        "bottom": 190,
+        "left": 54
+      }
+    },
+    {
+      "id": "stranger",
+      "name": null,
+      "path": "unknown/stranger.png",
+      "box": {
+        "top": 36,
+        "right": 202,
+        "bottom": 190,
+        "left": 54
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "team",
+      "path": "groups/team.png",
+      "faces": [
+        {
+          "label": "Alex Morgan",
+          "box": {
+            "top": 86,
+            "right": 200,
+            "bottom": 232,
+            "left": 60
+          }
+        },
+        {
+          "label": "Jordan Lee",
+          "box": {
+            "top": 78,
+            "right": 432,
+            "bottom": 228,
+            "left": 288
+          }
+        },
+        {
+          "label": null,
+          "box": {
+            "top": 89,
+            "right": 660,
+            "bottom": 234,
+            "left": 520
+          }
+        }
+      ]
+    },
+    {
+      "id": "huddle",
+      "path": "groups/huddle.png",
+      "faces": [
+        {
+          "label": "Sam Rivera",
+          "box": {
+            "top": 92,
+            "right": 198,
+            "bottom": 234,
+            "left": 62
+          }
+        },
+        {
+          "label": "Alex Morgan",
+          "box": {
+            "top": 74,
+            "right": 433,
+            "bottom": 225,
+            "left": 287
+          }
+        },
+        {
+          "label": "Jordan Lee",
+          "box": {
+            "top": 92,
+            "right": 660,
+            "bottom": 234,
+            "left": 524
+          }
+        }
+      ]
+    }
+  ],
+  "video_frames": [
+    "groups/team.png",
+    "groups/huddle.png"
+  ]
+}

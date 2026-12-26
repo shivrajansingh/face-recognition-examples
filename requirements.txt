@@ -1,0 +1,3 @@
+# Core dependency: offline demo, image annotation and face cropping.
+# Python 3.10+ is required.
+Pillow==11.3.0

@@ -1,0 +1,12 @@
+# Optional computer-vision extras for real face detection, recognition and video.
+#
+# dlib is distributed as source only on PyPI, so installing it needs CMake and a
+# C++ compiler (see README.md, "Optional: real face detection and video").
+# setuptools is pinned because face_recognition_models imports pkg_resources,
+# which is no longer bundled with Python 3.12+ virtual environments.
+-r requirements.txt
+setuptools==75.6.0
+numpy==2.2.6
+dlib==20.0.1
+face_recognition==1.4.4
+opencv-python==4.14.0.94
